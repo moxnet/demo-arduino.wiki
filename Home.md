@@ -21,6 +21,7 @@ PIN4|GND|负极
 
 ### HC-SR04
 超声波测距模块
+
 PIN|Fun|Description
 ---|---|---------
 PIN1|VCC|正极,5V
